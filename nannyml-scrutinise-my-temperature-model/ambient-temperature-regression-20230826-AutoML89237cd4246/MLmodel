@@ -1,0 +1,41 @@
+artifact_path: outputs/mlflow-model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.8.17
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: pickle
+    sklearn_version: 0.22.1
+metadata:
+  azureml.base_image: mcr.microsoft.com/azureml/curated/azureml-automl:142
+  azureml.engine: automl
+mlflow_version: 2.4.1
+model_uuid: 7e5adc8eae144082a4146ef9b732cd91
+run_id: AutoML_89237cd4-208e-495d-973d-50bc4dc609b2_46
+signature:
+  inputs: '[{"type": "string", "name": "Path"}, {"type": "double", "name": "ambient_altitude_metre"},
+    {"type": "long", "name": "ambient_humidity_pct"}, {"type": "double", "name": "ambient_pressure_hpa"},
+    {"type": "long", "name": "batt_millivolt"}, {"type": "long", "name": "cpu0_reset_reason"},
+    {"type": "long", "name": "cpu1_reset_reason"}, {"type": "long", "name": "cpu_wake_up_cause"},
+    {"type": "long", "name": "esp_reset_reason"}, {"type": "long", "name": "heap_usage_kb"},
+    {"type": "long", "name": "is_batt_charging"}, {"type": "long", "name": "last_rx_sec"},
+    {"type": "long", "name": "power_milliamp"}, {"type": "long", "name": "uptime_sec"},
+    {"type": "string", "name": "deviceId"}, {"type": "string", "name": "hubName"},
+    {"type": "string", "name": "operationTimestamp"}, {"type": "double", "name": "altitude"},
+    {"type": "string", "name": "bt_loudest_tx_mac"}, {"type": "double", "name": "bt_loudest_tx_rssi"},
+    {"type": "double", "name": "bt_num_devices"}, {"type": "double", "name": "gps_heading_deg"},
+    {"type": "double", "name": "gps_pos_age_sec"}, {"type": "double", "name": "gps_speed_kmh"},
+    {"type": "double", "name": "hdop"}, {"type": "double", "name": "latitude"}, {"type":
+    "double", "name": "longitude"}, {"type": "double", "name": "sats"}, {"type": "double",
+    "name": "wifi_inflight_pkt_data_len_all_chans"}, {"type": "double", "name": "wifi_inflight_pkts_all_chans"},
+    {"type": "double", "name": "wifi_loudest_tx_chan"}, {"type": "string", "name":
+    "wifi_loudest_tx_mac"}, {"type": "double", "name": "wifi_loudest_tx_rssi"}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+utc_time_created: '2023-08-26 10:53:06.722286'
