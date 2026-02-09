@@ -126,7 +126,7 @@ msgpack==1.0.5
 msrest==0.7.1
 msrestazure==0.6.4
 nbclient==0.8.0
-nbconvert==7.6.0
+nbconvert==7.17.0
 nbformat==5.9.0
 ndg-httpsclient==0.5.1
 nest-asyncio==1.5.6
